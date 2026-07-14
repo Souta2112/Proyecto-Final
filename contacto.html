@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Smarket Solutions</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+<!-- Header inicial de nuestra pagina web y Menu de Navegacion-->
+    <header>
+        <nav class="nav">
+            <a href="index.html"><img src="./images/logo.png" alt="Logo de Smarket Solutions" class="logo"></a>
+            <div class="nav-links" id="menu">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="servicios.html" class="nav-link">Servicios</a>
+                <a href="contacto.html" class="nav-link">Contacto</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="reservacion">
+                <h2>Contactanos</h2>
+                <p>
+                    Estamos aqui para ayudarte con tus dudas,
+                    soporte y soluciones digitales para tu negocio
+                    o tu hogar.
+                </p>
+            </div>
+            
+            <div>
+                <!--Formulario-->
+                <div class="formContacto">
+                    <form id="formReservacion">
+
+                        <div class="form">
+                            <label>Nombre Completo</label>
+                            <input type="text" id="nombre" placeholder="Nombre Completo">
+                        </div>
+
+                        <div class="form">
+                            <label>Correo Electronico</label>
+                            <input type="email" id="email" placeholder="Correo Electronico">
+                        </div>
+
+                        <div class="form">
+                            <label>Telefono</label>
+                            <input type="tel" id="telefono" placeholder="Telefono">
+                        </div>
+
+                        <div class="form">
+                            <label>Mensaje</label>
+                            <textarea id="mensaje" placeholder="Escribe tu mensaje"></textarea>
+                        </div>
+
+                        <button type="submit">Enviar Mensaje</button>
+                    </form>
+                </div>
+
+                <!--Location-->
+                <div class="mb-10">
+                    <h3>Encuentranos</h3>
+                         <iframe 
+                            src="https://www.google.com/maps?q=Santo%20Domingo%20Republica%20Dominicana&output=embed"
+                            width="100%"
+                            height="300"
+                            style="border:0;"
+                            loading="lazy">
+                        </iframe>
+
+                        <div class="contacto">
+                            <p>Direccion: Santo Domingo, Republica Dominicana</p>
+                            <p>Email: smarket@solutions.com</p>
+                            <p>Telefono: +1 (809)-321-9814</p>
+                            <p>Horario: Lunes - Viernes | 8:00 AM - 6:00 PM</p>
+                        </div>
+                </div>
+                
+            </div>
+        </section>
+    </main>
+
+    <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,516 @@
+:root {
+    --main-color: #0e49b6;
+    --second-color: #570eb6;
+    --third-color: #f4f7ff;
+}
+
+body {
+    background-color: #0b1322;
+    font-family: Roboto, sans-serif;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Logo */
+
+.logo {
+    width: 140px;
+    filter: drop-shadow(0 0 10px #570eb6);
+    transition: filter .3s;
+    height: auto;
+    display: block;
+    flex-shrink: 0;
+}
+
+.logo:hover {
+    filter: drop-shadow(0 0 10px #570eb6)
+    drop-shadow(0 0 20px #570eb6)
+}
+
+/* Logo */
+
+/* Navegacion inicio */
+
+.nav {
+    background-color: var(--main-color);
+    padding: 20px;
+    display: flex;
+    grid-template-columns: repeat(2, max-content); /* Esto nos creara las 2 columnas verticales para tener el logo y el <nav> en la misma linea */
+    align-items: center;
+    justify-content: space-between; /* Esto nos mantiene un espacio entre el logo y el <nav> */
+    height: 80px;
+    position: relative;
+}
+
+.nav-links {
+    display:flex;
+    gap:35px;
+    position:static;
+    pointer-events:auto;
+    background:none;
+    width:auto;
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.nav-links a:hover {
+    color: black;
+}
+
+/* Navegacion final */
+
+/* Main Info */
+
+main {
+    width: 95%;
+    max-width: 1500px;
+    margin: 60px auto;
+    padding: 20px;
+    display: grid;
+    gap: 24px;
+}
+
+.main-info {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    margin: 80px auto;
+}
+
+.main-text{
+    flex:1;
+}
+
+.main-text h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: var(--main-color);
+    filter: drop-shadow(0 0 1px #0e49b6);
+    transition: filter .3s;
+}
+.main-text h2:hover{
+    filter: drop-shadow(0 0 8px #0e49b6);
+}
+
+
+
+.about-text p{
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.index-image{
+    flex:1;
+    display: flex;
+    justify-content: center;
+}
+
+.index-image img{
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+}
+
+.white{
+    color:rgb(204, 204, 204);
+}
+
+.main-buttons{
+    display: flex;
+    margin-top: 25px;
+}
+
+.serv-btn{
+    display:inline-block;
+    padding:14px 28px;
+    background: linear-gradient(135deg,#2563eb,#1d4ed8);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 12px;
+    cursor:pointer;
+    transition: .3s ease;
+    box-shadow: 0 8px 20px rgba(37,99,235,.35)
+}
+
+.serv-btn:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(37,99,235,.55);
+    background: linear-gradient(135deg, #3b82f6,#2563eb);
+}
+
+.serv-btn:active{
+    transform: translateY(0)
+}
+
+/* Fin Main Info */
+
+/* Main Oferta */
+
+.oferta{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    gap: 60px;
+    margin: 80px auto;
+    padding: 50px;
+    background: #0e49b6;
+    border-radius: 20px;
+    overflow:hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,.35);
+    transition: .3s;
+}
+
+.oferta:hover{
+    transform:translateY(-10px);
+}
+
+.contenido-oferta{
+    flex:1;
+}
+
+.oferta-esp{
+    color: #8ec5ff;
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    margin-bottom:10px;
+}
+
+.precio{
+    font-size:5rem;
+    font-weight:800;
+    line-height:1;
+    margin-bottom:20px
+}
+
+.moneda{
+    font-size:3rem;
+    vertical-align:bottom;
+}
+
+.tiempo{
+    font-size:1.5rem;
+    font-weight:600;
+}
+
+.titulo-oferta{
+    font-weight: bold;
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.oferta-descripcion{
+    font-size:1.1rem;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.oferta-imagen img{
+    flex: 1;
+    width:100%;
+    max-width:500px;
+    transition:.3s;
+}
+
+/* Fin Main Oferta */
+
+/* Mas Info */
+
+.info{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    background-color: var(--second-color);
+    gap:30px;
+    margin: 40px auto auto;
+    padding: 25px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,.35);
+    transition: 0.3s;
+}
+
+.info:hover{
+    transform: translateY(-10);
+}
+
+.titulo-info1,.titulo-info2,.titulo-info3{
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.descripcion-info1,.descripcion-info2,.descripcion-info3{
+    font-size: 16px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.info1,.info2,.info3{
+    flex: 1;
+}
+
+/* Fin Mas Info */
+
+/* Tabla */
+
+.planes{
+    margin:80px auto;
+}
+
+.tabla-precios{
+    width: 100%;
+    border-collapse:collapse;
+    background:#16213e;
+    border-radius: 15px;
+    overflow:hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,.35);
+}
+
+.tabla-precios thead{
+    background: var(--main-color)
+}
+
+.tabla-precios th,.tabla-precios td{
+    padding:18px;
+    text-align: center;
+}
+
+.tabla-precios th{
+    font-size:20px;
+    color:white;
+}
+
+.tabla-precios tbody tr{
+    border-bottom:1px solid rgba(255,255,255,.1);
+    transition:.3s;
+}
+
+.tabla-precios tbody tr:hover{
+    background:#203354;
+}
+
+.oferta-plan{
+    background: var(--second-color);
+    font-weight:bold;
+}
+
+.hot{
+    color: yellow;
+    font-size: 24px;
+}
+
+/* Beneficios */
+
+.lista-beneficios{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lista-beneficios li{
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 18px;
+    line-height: 1.6;
+}
+
+.lista-beneficios li::before{
+    content: "✔";
+    color: #7c3aed;
+    font-size: 18px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+/* Form */
+
+.reservacion{
+    max-width: 750px;
+    margin:80px auto;
+    padding: 45px;
+    background-color: var(--third-color);
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.12)
+}
+
+.reservacion h2{
+    font-weight: bold;
+    text-align: center;
+    font-size: 32px;
+    color: #0057ff;
+    margin: bottom 10px;
+}
+
+.reservacion p{
+    text-align: center;
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.form{
+    margin-bottom: 22px;
+    color: #000000
+}
+
+.form label{
+    display: block;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.form input, .form select, .form textarea{
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form input:focus, .form select:focus, .form textarea:focus{
+    border-color: #0057ff;
+    box-shadow: 0 0 8px rgba(0,87,255,0.25);
+}
+
+.form textarea{
+    resize: none;
+    min-height: 120px;
+}
+
+.form-checkbox{
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+
+.form-checkbox input{
+    width: 18px;
+    height: 18px;
+}
+
+.form-checkbox label{
+    margin: 0;
+    font-weight: normal;
+    font-size: 14px;
+    color:#000000;
+}
+.red {
+    color: red;
+}
+
+.reservacion button{
+    width: 100%;
+    padding: 16px;
+    margin-top: 15px;
+    background: linear-gradient(135deg, #0057ff, #003bb5);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor:pointer;
+    transition: 0.3s;
+}
+
+/* Fin Form */
+
+/* Contacto */
+
+.contacto p{
+    color:#000000;
+}
+/* Responsive para pantallas de 375px */
+
+@media (max-width: 375px){
+    .nav{
+        flex-direction: column;
+        height: auto;
+        gap: 20px;
+    }
+
+    .nav-links{
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .main-info{
+        flex-direction: column;
+        text-align: center;
+        margin: 30px auto;
+    }
+
+    .main-buttons{
+        justify-content: center;
+    }
+
+    .main-text h2{
+        font-size: 2rem;
+    }
+
+    .index-image img{
+        flex-direction: column;
+        text-align: center;
+        padding: 30px;
+    }
+
+    .precio{
+        font-size: 3rem;
+    }
+
+    .oferta-imagen img{
+        max-width: 250px;
+    }
+
+    .info{
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+/* Responsive para 768px */
+
+@media (max-width: 768px){
+
+    .main-info{
+        flex-wrap: wrap;
+        text-align:center
+    }
+
+    .main-buttons{
+        justify-content: center;
+    }
+
+    .oferta{
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .precio{
+        font-size: 4rem;
+    }
+
+    .oferta-imagen img{
+        max-width: 350px;
+    }
+
+    .info{
+        flex-direction: column;
+        text-align: center;
+    }
+
+ }

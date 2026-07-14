@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Smarket Solutions</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+<!-- Header inicial de nuestra pagina web y Menu de Navegacion-->
+    <header>
+        <nav class="nav">
+            <a href="index.html"><img src="./images/logo.png" alt="Logo de Smarket Solutions" class="logo"></a>
+            <div class="nav-links" id="menu">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="servicios.html" class="nav-link">Servicios</a>
+                <a href="contacto.html" class="nav-link">Contacto</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <h2 style="font-weight: bold; font-size: large;">Nuestros Planes:</h2>
+        <p class="serv-texto">
+            Nuestros planes para los mejores clientes incluyen equipo WiFi y datos ilimitados.
+        </p>
+        <section class="planes">
+    <table class="tabla-precios">
+
+        <thead>
+            <tr>
+                <th>Planes:</th>
+                <th>Starter</th>
+                <th>Smarket Plus</th>
+                <th>Business</th>
+                <th>Enterprise</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>Mensualidad:</td>
+                <td>RD$1,499 DOP</td>
+                <td class="oferta-plan"><span class="hot"><strong>RD$2,000 DOP</strong></span></td>
+                <td>RD$2,999 DOP</td>
+                <td>RD$5,999 DOP</td>
+                <td>
+</td>
+            </tr>
+
+            <tr></tr>
+
+                <td>Ideal para:</td>
+                <td>Emprendedores o Familia</td>
+                <td class="oferta-plan">Oferta Especial</td>
+                <td>Pequeñas empresas</td>
+                <td>Empresas</td>
+            </tr>
+            <tr>
+                <td>Incluye:</td>
+                <td><ul class="lista-beneficios">
+
+        <li>Garantía de precio por 2 años. Cancelas cuando quieras.</li>
+
+        <li>Conexion WiFi sencilla y sin interrupciones.</li>
+
+        <li>Instalacion gratis y soporte técnico 24/7.</li>
+
+        <li>Sin contrato anual. Facilidad de pago.</li>
+
+    </ul></td>
+                <td class="oferta-plan"><ul class="lista-beneficios">
+
+        <li>Garantía de precio por 2 años. Cancelas cuando quieras.</li>
+
+        <li>Velocidad rapida y constante, incluso en las horas pico.</li>
+
+        <li>Ofertas exclusivas por formar parte de SmarketPlus</li>
+
+        <li>Instalacion gratis y soporte técnico 24/7.</li>
+
+        <li>Sin contrato anual. Facilidad de pago.</li>
+
+    </ul></td>
+                <td><ul class="lista-beneficios">
+
+        <li>Garantía de precio por 2 años. Cancelas cuando quieras.</li>
+
+        <li>El WiFi mas confiable con conexion por fibra optica</li>
+
+        <li>HBO+, Netflix y Disney+ gratis por 1 año</li>
+
+        <li>Instalacion gratis y soporte técnico 24/7.</li>
+
+        <li>Sin contrato anual. Facilidad de pago.</li>
+
+    </ul></td>
+                <td><ul class="lista-beneficios">
+
+                 <li>Garantía de precio por 2 años. Cancelas cuando quieras.</li>
+
+                    <li>El WiFi mas confiable con conexion por fibra optica</li>
+                    
+                    <li>HBO+, Netflix y Disney+ gratis por 2 años</li>
+
+                    <li>Instalacion gratis y soporte técnico 24/7.</li>
+
+                    <li>Sin contrato anual. Facilidad de pago.</li>
+
+                    </ul>
+</td>
+        </tbody>
+    </table>
+</section>
+<section class="reservacion">
+    <h2>Reserva tu plan ahora!</h2>
+    <p>Completa tus datos y selecciona el plan que mejor se adapte a tus necesidades.</p>
+
+    <form id="formReservacion">
+        <div class="form">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+        </div>
+        <div class="form">
+            <label for="apellido">Apellido</label>
+            <input type="text" id="apellido" name="apellido" placeholder="Escribe tu apellido" required>
+        </div>
+        <div class="form">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Escribe tu Correo Electronico" required>
+        </div>
+        <div class="form">
+            <label for="telefono">Telefono/Celular</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="809-000-0000" required>
+        </div>
+        <div class="form">
+            <label for="plan">Plan</label>
+            <select id="plan" name="plan" required>
+                <option value="">
+                    -- Selecciona un plan --
+                </option>
+                <option value="Starter">
+                    Starter
+                </option>
+                <option value="Smarket Plus">
+                    Smarket Plus
+                </option>
+                <option value="Business">
+                    Business
+                </option>
+                <option value="Enterprise">
+                    Enterprise
+                </option>
+            </select>
+        </div>
+        <div class="form">
+            <label for="mensaje">
+                Cuentanos un poco sobre que estas buscando exactamente.
+            </label>
+            <textarea id="mensaje" name="mensaje" placeholder="Describe tus necesidades o dudas..." rows="5"></textarea>
+        </div>
+
+        <!--Checkbox-->
+        <div class="form-checkbox">
+            <input type="checkbox" id="terminos" name="terminos" required>
+            <label for="terminos">Acepto recibir informacion sobre Smarket Solutions y sus planes.<span class="red">*</span></label>
+        </div>
+        <button type="submit">
+            Reservar mi plan
+        </button>
+    </form>
+</section>
+    </main>
+    <script src="./app.js"></script>
+</body>
+</html>
